@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e246y-level-e-selector-2026-12-01": {
+   "seal_label": "OMEGA-000001523",
+   "seal_number": 1523,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "9481351005bc1038ce9316c1dae0fb56bce98227df235c75cf6750798818a49f",
+   "verifier": "verify_e246y_offline.py: exit 0 \u00b7 }",
+   "ip_flagged": 0,
+   "decision_id": "fd_251141e3330d457b90c15f84",
+   "sealed_at": "2026-12-01T10:56:45Z",
+   "bundle": "https://clawx.click/evidence/e246y-level-e-selector-2026-12-01/"
+  }
+ }
+}

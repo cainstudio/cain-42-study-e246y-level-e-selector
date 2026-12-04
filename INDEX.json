@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e246y-level-e-selector-2026-12-01",
+  "seal": "OMEGA-000001523",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T10:56:45Z",
+  "sealed_merkle_root": "9481351005bc1038ce9316c1dae0fb56bce98227df235c75cf6750798818a49f",
+  "root_matches": true,
+  "study_verdict": "LEVEL_E_PARTIAL"
+ }
+]
